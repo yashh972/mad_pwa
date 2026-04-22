@@ -1,0 +1,11 @@
+<!-- Favicon placeholder - replace with actual favicon -->
+<!-- Place actual favicon.ico in public folder -->
+
+This is a placeholder. To add a real favicon:
+
+1. Create a 32x32 pixel image (ICO format)
+2. Save as `favicon.ico` in this folder
+3. Common tools:
+   - https://favicon.io/
+   - https://realfavicongenerator.net/
+   - ImageMagick: `convert image.png -define icon:auto-resize=256,128,96,64,48,32,16 favicon.ico`

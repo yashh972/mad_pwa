@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mad_pwa/static/css/main.331503c9.css",
+    "main.js": "/mad_pwa/static/js/main.fa45a4f4.js",
+    "index.html": "/mad_pwa/index.html",
+    "main.331503c9.css.map": "/mad_pwa/static/css/main.331503c9.css.map",
+    "main.fa45a4f4.js.map": "/mad_pwa/static/js/main.fa45a4f4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.331503c9.css",
+    "static/js/main.fa45a4f4.js"
+  ]
+}
